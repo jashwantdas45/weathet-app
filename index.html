@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+   <script src='https://kit.fontawesome.com/65fd5e1a9d.js' crossorigin='anonymous'></script>
+</head>
+<body>
+  <header>
+    <div class="appName dflexc">
+            
+           <h1 id="weather">Weather App</h1>
+    
+           <div class="inputBar">
+               <input id="input" class="input" type="text">
+               <button id="btn">search</button>
+          </div>
+    
+    </div>
+  </header>
+
+  <main>
+     
+    <div class="tmp dflexc">
+      <h1 id="temp"></h1>
+      <h3 id="ads">Lagos, NG</h3>
+     </div>
+
+     <div class="dflex brokenIcon">
+      <i class="fa-regular fa-cloud icon"></i>
+      <i class="fa-solid fa-cloud icon"></i>
+      <p id="broken">broken clodus</p>
+     </div>
+
+     <div class="cards dflex">
+
+      <div class="card dflexc">
+      <i class="fa-solid fa-temperature-low tharma"></i>
+      <p id="humi" class="cardtmp">0%</p>
+      <p class="humidity">Humidity</p>
+      </div>
+
+      <div class="card dflexc">
+      <i class="fa-solid fa-wind tharma"></i>
+      <p id="wind" class="cardtmp">6.2mps</p>
+      <p class="humidity">Wind</p>
+      </div>
+
+      <div class="card dflexc">
+    <i class="fa-solid fa-rainbow tharma"></i>
+      <p id="air" class="cardtmp">0000</p>
+      <p class="humidity">Air Pressure</p>
+      </div>
+
+     </div>
+  
+    </main>
+
+  <footer>
+
+  </footer>
+</body>
+<script src="script.js"> </script>
+</html>
